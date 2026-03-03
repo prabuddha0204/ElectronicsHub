@@ -1,0 +1,20 @@
+body {
+  cursor: none;
+}
+
+.custom-cursor {
+  width: 18px;
+  height: 18px;
+  border: 2px solid white;
+  border-radius: 50%;
+  position: fixed;
+  pointer-events: none;
+  transform: translate(-50%, -50%);
+  z-index: 9999;
+
+  transition:
+    transform 0.15s ease,
+    opacity 0.3s ease,
+    left 0.05s linear,
+    top 0.05s linear;
+}
